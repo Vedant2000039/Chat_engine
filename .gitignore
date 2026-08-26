@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.env.example
+LEARNING_LOG.md
+
+Epic.docx
+PROJECT_STATUS_SUMMARY.md
+output.txt
+frontend/node_modules/
+frontend/dist/
